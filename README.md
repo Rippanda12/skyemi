@@ -13,7 +13,7 @@ SkyEMI loads the community [NEU repo](https://github.com/NotEnoughUpdates/NotEno
 - Supplies item stacks and counts to [Shardsmith](https://github.com/Rippanda12/shardsmith), [SkyGarden](https://github.com/Rippanda12/skygarden) and [SkyStorage](https://github.com/Rippanda12/skystorage).
 
 ## Install
-Requires Fabric Loader, Fabric API and PF-EMI (`pf-emi 2.0.0+26.2`). Download the jar from [Releases](../../releases).
+Requires Fabric Loader, [Fabric API](https://modrinth.com/mod/fabric-api) and [PF-EMI](https://modrinth.com/mod/pf-emi) (`pf-emi 2.0.0+26.2`). Download the jar from [Releases](../../releases).
 
 ## Build
 ```bash
