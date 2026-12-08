@@ -1,0 +1,36 @@
+{
+  "required": true,
+  "package": "dev.rippanda12.skyemi.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "EmiFallbackDisableMixin",
+    "EmiEmptyRecipeMapMixin",
+    "EmiLoadOnceMixin",
+    "EmiStackListMixin",
+    "EmiSearchGroupMixin",
+    "EmiSidebarGroupClickMixin",
+    "GuiGraphicsExtractorAccessor",
+    "EmiSidebarCacheMixin",
+    "StackBatcherCacheMixin",
+    "BoMDefaultsMixin",
+    "EmiPlayerInventoryMixin",
+    "EmiSlotOverlayMixin",
+    "BoMGoalDebugMixin",
+    "EmiStackHashMixin",
+    "AbstractContainerScreenAccessor",
+    "EmiHoveredShardMixin",
+    "EmiTagQueryMixin",
+    "EmiNameAliasMixin",
+    "EmiSearchMathMixin",
+    "EmiSearchDeferMixin",
+    "EmiReloadTimingMixin",
+    "CustomDataIdMixin",
+    "EmiCraftablesSkipMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  },
+  "mixinextras": {
+    "minVersion": "0.5.0"
+  }
+}

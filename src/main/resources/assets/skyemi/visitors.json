@@ -1,0 +1,502 @@
+[
+ {
+  "npc": "Bruuh",
+  "rarity": "LEGENDARY",
+  "bonus": [
+   {
+    "name": "Fairy Soul",
+    "amount": "1"
+   }
+  ],
+  "note": "Fairy Soul"
+ },
+ {
+  "npc": "Carpenter",
+  "rarity": "RARE",
+  "bonus": [],
+  "note": "Unlocks the Greenhouse on first visit"
+ },
+ {
+  "npc": "Carrot King Avatar",
+  "rarity": "LEGENDARY",
+  "bonus": [
+   {
+    "name": "Poignant Lucky Clover",
+    "amount": "1"
+   }
+  ],
+  "note": "Poignant Lucky Clover"
+ },
+ {
+  "npc": "Chantelle",
+  "rarity": "RARE",
+  "bonus": [
+   {
+    "name": "Carnival Ticket",
+    "amount": "5"
+   }
+  ],
+  "note": "Carnival Ticket"
+ },
+ {
+  "npc": "Chunk",
+  "rarity": "UNCOMMON",
+  "bonus": [
+   {
+    "name": "Superboom TNT",
+    "amount": "1"
+   }
+  ],
+  "note": "Superboom TNT"
+ },
+ {
+  "npc": "Duncan",
+  "rarity": "RARE",
+  "bonus": [
+   {
+    "name": "Farming Exp Boost",
+    "amount": "1"
+   }
+  ],
+  "note": "Farming Exp Boost; ((5%) chance)"
+ },
+ {
+  "npc": "Dusk",
+  "rarity": "UNCOMMON",
+  "bonus": [],
+  "note": "Random Level I Rune"
+ },
+ {
+  "npc": "Emissary Carlton",
+  "rarity": "UNCOMMON",
+  "bonus": [],
+  "note": "Mithril Powder or Gemstone Powder"
+ },
+ {
+  "npc": "Emissary Ceanna",
+  "rarity": "UNCOMMON",
+  "bonus": [],
+  "note": "Mithril Powder or Gemstone Powder"
+ },
+ {
+  "npc": "Emissary Fraiser",
+  "rarity": "UNCOMMON",
+  "bonus": [],
+  "note": "Mithril Powder or Gemstone Powder"
+ },
+ {
+  "npc": "Emissary Sisko",
+  "rarity": "RARE",
+  "bonus": [],
+  "note": "Mithril Powder or Gemstone Powder"
+ },
+ {
+  "npc": "Emissary Wilson",
+  "rarity": "UNCOMMON",
+  "bonus": [],
+  "note": "Mithril Powder or Gemstone Powder"
+ },
+ {
+  "npc": "Fear Mongerer",
+  "rarity": "UNCOMMON",
+  "bonus": [
+   {
+    "name": "Green Candy",
+    "amount": "1"
+   },
+   {
+    "name": "Purple Candy",
+    "amount": "1"
+   }
+  ],
+  "note": "Green Candy or Purple Candy"
+ },
+ {
+  "npc": "Frozen Alex",
+  "rarity": "RARE",
+  "bonus": [
+   {
+    "name": "Ice Essence",
+    "amount": "10"
+   }
+  ],
+  "note": "Ice Essence"
+ },
+ {
+  "npc": "Gemma",
+  "rarity": "RARE",
+  "bonus": [
+   {
+    "name": "Diamond Essence",
+    "amount": "10"
+   }
+  ],
+  "note": "Diamond Essence"
+ },
+ {
+  "npc": "Geonathan Greatforge",
+  "rarity": "UNCOMMON",
+  "bonus": [
+   {
+    "name": "Biofuel",
+    "amount": "1"
+   }
+  ],
+  "note": "Biofuel; +15,000 Farming XP; 30 Copper"
+ },
+ {
+  "npc": "Ghost of Armorsmith",
+  "rarity": "LEGENDARY",
+  "bonus": [
+   {
+    "name": "Ectoplasm",
+    "amount": "1"
+   }
+  ],
+  "note": "Ectoplasm"
+ },
+ {
+  "npc": "Ghost of Baking Specialist",
+  "rarity": "LEGENDARY",
+  "bonus": [
+   {
+    "name": "Ectoplasm",
+    "amount": "1"
+   }
+  ],
+  "note": "Ectoplasm"
+ },
+ {
+  "npc": "Ghost of Game Agent",
+  "rarity": "LEGENDARY",
+  "bonus": [
+   {
+    "name": "Ectoplasm",
+    "amount": "1"
+   }
+  ],
+  "note": "Ectoplasm"
+ },
+ {
+  "npc": "Ghost of Goon",
+  "rarity": "LEGENDARY",
+  "bonus": [
+   {
+    "name": "Ectoplasm",
+    "amount": "1"
+   }
+  ],
+  "note": "Ectoplasm"
+ },
+ {
+  "npc": "Ghost of Warren",
+  "rarity": "LEGENDARY",
+  "bonus": [
+   {
+    "name": "Ectoplasm",
+    "amount": "1"
+   }
+  ],
+  "note": "Ectoplasm"
+ },
+ {
+  "npc": "Gold Forger",
+  "rarity": "RARE",
+  "bonus": [],
+  "note": "2-5 Gold Essence"
+ },
+ {
+  "npc": "Gwendolyn",
+  "rarity": "RARE",
+  "bonus": [],
+  "note": ""
+ },
+ {
+  "npc": "Hoppity",
+  "rarity": "LEGENDARY",
+  "bonus": [],
+  "note": "1 Random Chocolate Rabbit"
+ },
+ {
+  "npc": "Hungry Hiker",
+  "rarity": "UNCOMMON",
+  "bonus": [
+   {
+    "name": "Farming Exp Boost",
+    "amount": "1"
+   }
+  ],
+  "note": "Farming Exp Boost"
+ },
+ {
+  "npc": "Jacob",
+  "rarity": "UNCOMMON",
+  "bonus": [
+   {
+    "name": "Jacob's Ticket",
+    "amount": "1"
+   },
+   {
+    "name": "Farming Contest Display",
+    "amount": "1"
+   }
+  ],
+  "note": "Jacob's Ticket; Farming Contest Display if charmed"
+ },
+ {
+  "npc": "Jeff",
+  "rarity": "LEGENDARY",
+  "bonus": [],
+  "note": "Sowdust"
+ },
+ {
+  "npc": "Jerry",
+  "rarity": "LEGENDARY",
+  "bonus": [
+   {
+    "name": "Unfulfilled Jerryseed",
+    "amount": "1"
+   }
+  ],
+  "note": "+500 Farming XP (When Garden); 5 Copper (When Garden); Unfulfilled Jerryseed (random)"
+ },
+ {
+  "npc": "Jotraeline Greatforge",
+  "rarity": "UNCOMMON",
+  "bonus": [
+   {
+    "name": "Biofuel",
+    "amount": "1"
+   }
+  ],
+  "note": "Biofuel; +15,000 Farming XP; 30 Copper"
+ },
+ {
+  "npc": "Librarian",
+  "rarity": "UNCOMMON",
+  "bonus": [
+   {
+    "name": "Enchanted Book",
+    "amount": "1"
+   }
+  ],
+  "note": "Random Farming Enchanted Book"
+ },
+ {
+  "npc": "Maeve",
+  "rarity": "MYTHIC",
+  "bonus": [],
+  "note": "Harvest Harbinger V Potion"
+ },
+ {
+  "npc": "Mayor Aatrox",
+  "rarity": "LEGENDARY",
+  "bonus": [
+   {
+    "name": "Voter's Badge",
+    "amount": "1"
+   },
+   {
+    "name": "VIP Voter's Badge",
+    "amount": "1"
+   },
+   {
+    "name": "Elite Voter's Badge",
+    "amount": "1"
+   },
+   {
+    "name": "Supreme Voter's Badge",
+    "amount": "1"
+   }
+  ],
+  "note": ""
+ },
+ {
+  "npc": "Moby",
+  "rarity": "RARE",
+  "bonus": [
+   {
+    "name": "Chum",
+    "amount": "1"
+   }
+  ],
+  "note": "Chum"
+ },
+ {
+  "npc": "Odawa",
+  "rarity": "UNCOMMON",
+  "bonus": [
+   {
+    "name": "Jungle Key",
+    "amount": "1"
+   }
+  ],
+  "note": "Jungle Key"
+ },
+ {
+  "npc": "Oringo",
+  "rarity": "UNCOMMON",
+  "bonus": [
+   {
+    "name": "Pet Cake",
+    "amount": "1"
+   }
+  ],
+  "note": "Pet Cake"
+ },
+ {
+  "npc": "Pest Wrangler",
+  "rarity": "UNCOMMON",
+  "bonus": [
+   {
+    "name": "Fine Flour",
+    "amount": "5"
+   }
+  ],
+  "note": "Fine Flour"
+ },
+ {
+  "npc": "Pest Wrangler?",
+  "rarity": "LEGENDARY",
+  "bonus": [
+   {
+    "name": "Fine Flour",
+    "amount": "50"
+   }
+  ],
+  "note": "Fine Flour"
+ },
+ {
+  "npc": "Ravenous Rhino",
+  "rarity": "MYTHIC",
+  "bonus": [],
+  "note": "Dedication IV book"
+ },
+ {
+  "npc": "Rhys",
+  "rarity": "UNCOMMON",
+  "bonus": [],
+  "note": "+1,000 Farming XP; 2 Copper"
+ },
+ {
+  "npc": "Sam",
+  "rarity": "LEGENDARY",
+  "bonus": [
+   {
+    "name": "Tool Exp Capsule",
+    "amount": "1"
+   }
+  ],
+  "note": "Tool Exp Capsule"
+ },
+ {
+  "npc": "Seymour",
+  "rarity": "RARE",
+  "bonus": [],
+  "note": "Random piece of Seymour's Special Armor"
+ },
+ {
+  "npc": "Shaggy",
+  "rarity": "UNCOMMON",
+  "bonus": [
+   {
+    "name": "Arachne Fragment",
+    "amount": "1"
+   }
+  ],
+  "note": "Arachne Fragment"
+ },
+ {
+  "npc": "Spaceman",
+  "rarity": "SPECIAL",
+  "bonus": [
+   {
+    "name": "Space Helmet",
+    "amount": "1"
+   },
+   {
+    "name": "Astronaut Minion Skin",
+    "amount": "1"
+   }
+  ],
+  "note": "Space Helmet; +100,000 Farming XP; 100 Copper; Astronaut Minion Skin if charmed"
+ },
+ {
+  "npc": "Tal Ker",
+  "rarity": "LEGENDARY",
+  "bonus": [],
+  "note": "Dimensional Infusion"
+ },
+ {
+  "npc": "Taylor",
+  "rarity": "SPECIAL",
+  "bonus": [
+   {
+    "name": "Fast Food Barn Skin",
+    "amount": "1"
+   }
+  ],
+  "note": "+614.4k Farming XP; Fast Food Barn Skin"
+ },
+ {
+  "npc": "Tia the Fairy",
+  "rarity": "RARE",
+  "bonus": [
+   {
+    "name": "Fairy Soul",
+    "amount": "1"
+   }
+  ],
+  "note": "Fairy Soul"
+ },
+ {
+  "npc": "Trevor",
+  "rarity": "UNCOMMON",
+  "bonus": [],
+  "note": "2 Pelts"
+ },
+ {
+  "npc": "Vargul",
+  "rarity": "LEGENDARY",
+  "bonus": [
+   {
+    "name": "Dark Candy",
+    "amount": "1"
+   }
+  ],
+  "note": "Dark Candy"
+ },
+ {
+  "npc": "Vincent",
+  "rarity": "LEGENDARY",
+  "bonus": [
+   {
+    "name": "Wild Strawberry Dye",
+    "amount": "1"
+   }
+  ],
+  "note": "Wild Strawberry Dye (0.04%)"
+ },
+ {
+  "npc": "Vinyl Collector",
+  "rarity": "RARE",
+  "bonus": [
+   {
+    "name": "Fine Flour",
+    "amount": "15"
+   }
+  ],
+  "note": "Fine Flour"
+ },
+ {
+  "npc": "Xalx",
+  "rarity": "UNCOMMON",
+  "bonus": [
+   {
+    "name": "Mysterious Crop",
+    "amount": "1"
+   }
+  ],
+  "note": "Mysterious Crop"
+ }
+]

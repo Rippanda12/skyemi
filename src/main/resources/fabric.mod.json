@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "skyemi",
+  "version": "${version}",
+  "name": "SkyBlock EMI",
+  "description": "Hypixel SkyBlock recipes from the NEU repo in EMI.",
+  "license": "GPL-3.0-only",
+  "icon": "assets/skyemi/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.rippanda12.skyemi.SkyEmi"
+    ],
+    "emi": [
+      "dev.rippanda12.skyemi.emi.SkyEmiPlugin"
+    ]
+  },
+  "mixins": [
+    "skyemi-emi.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~${minecraft}",
+    "fabric-api": "*",
+    "emi": "*"
+  },
+  "breaks": {
+    "skyrecipes": "*"
+  }
+}
